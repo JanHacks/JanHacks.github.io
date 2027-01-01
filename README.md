@@ -1,53 +1,64 @@
-# 🚀 JanHacks 2027
+# 🚀 JanHacks™ 2027
 
-**Kick off 2027 with a two-month teen hackathon (ages 13–18) focused on open-ended creation with zero AI.**
+**Co-Presented with [.xyz Domains](https://gen.xyz) & [Interview Cake](https://interviewcake.com)**
 
-🌐 **Official Website & Sponsorship Info:** https://janhacks.github.io  
-🏆 **Register & Submit on Devpost:** https://janhacks-2027.devpost.com
+A free, global, two-month online hackathon (**January 1 – March 1, 2027**) exclusively for teen builders aged **13–18** featuring **$8,500+ in prizes & perks** and a strict **zero-AI rule**.
 
----
-
-## 👋 Welcome to JanHacks 2027!
-
-JanHacks 2027 offers a two-month window from January 1 to March 1, 2027, for teen students aged 13–18 to build projects without any theme restrictions or AI tools. 
+🌐 **Website & Sponsorships:** https://janhacks.github.io  
+🏆 **Register & Submit:** https://janhacks-2027.devpost.com  
+📬 **Contact:** build.glitch@proton.me
 
 ---
 
-## 📅 Timeline & Eligibility
+## 👋 About JanHacks™ 2027
 
-- **Timeline:** Kicks off January 1, 2027 (00:00 UTC), submissions close March 1, 2027 (23:59 UTC), judging runs March 2–7, and winners are announced March 8, 2027.
-- **Eligibility:** Open exclusively to students aged 13–18 in middle or high school (or equivalent/homeschooled). No companies, agencies, or adults.
-- **Core Rules:** Strictly no AI-generated code or assets. Work solo or in teams of up to 4. Projects must be initiated during the event window.
+Instead of a rushed weekend sprint filled with LLM wrappers, JanHacks™ 2027 gives middle school, high school, and homeschooled builders **two full months** to craft real software, games, and tools completely from scratch—100% human-made code, art, and creativity.
 
 ---
 
-## 📦 How to Submit
+## 🤝 Partners & Sponsors
 
-Submit via **[Devpost](https://devpost.com)** before March 1, 2027, including:
-- Public GitHub/GitLab repository link
-- 1–2 minute demo video (5-minute max)
-- Project summary and tech stack details
+* **Platinum Partners:** [.xyz Domains](https://gen.xyz) • [Interview Cake](https://interviewcake.com)
+* **Gold Partner:** [CodeCrafters](https://codecrafters.io)
+* **Judging Technology Partner:** [OpenRubric](https://openrubric.com)
+* **Community Partner:** [Mobloom](https://mobloom.app)
 
----
-
-## 🏆 Prize Categories (10 Awards)
-
-All winners receive an official certificate and a spotlight feature:
-1. **1st Place — Grand Champion**
-2. **2nd Place — Runner-Up**
-3. **3rd Place — Bronze Winner**
-4. **Best Beginner Project**
-5. **Best Design & UI/UX**
-6. **Most Creative & Original Idea**
-7. **Best Game**
-8. **Best Web or Mobile App**
-9. **Best Developer Tool, Bot, or Utility**
-10. **Best Solo Hack**
+*Interested in sponsoring? View our tiers at [janhacks.github.io](https://janhacks.github.io).*
 
 ---
 
-## 📊 Judging Criteria
+## 📅 Schedule & Rules
 
-Submissions are evaluated on Creativity & Originality, Execution & Polish, Technical Craft & Design, and Fun & Usefulness.
+* **Build Window:** Jan 1, 2027 (00:00 UTC) – Mar 1, 2027 (23:59 UTC)
+* **Async Judging (via OpenRubric):** Mar 2 – Mar 7, 2027
+* **Winners Announced:** Mar 8, 2027
+* **Who Can Join:** Students aged **13–18** worldwide (solo or teams up to 4).
+* **Zero-AI Policy:** No AI-generated code, art, audio, or wrappers. All work must start on or after Jan 1, 2027.
 
-*Organized by **Nazim Kalim Shaikh** a 13 year old learning Web Development.*
+---
+
+## 📦 Submission Checklist
+
+1. Public **GitHub/GitLab repository** with commit history
+2. **1–2 minute demo video** (5 minutes max)
+3. Project overview and tech stack on **Devpost**
+
+---
+
+## 🏆 $8,500+ Prize Pool & Categories
+
+* **Team Perks:** CodeCrafters VIP memberships for all top-3 winning teammates (up to 4 per team), 100 free 1-year .xyz domains, and 50 full 7-day Interview Cake licenses.
+* **13 Award Tracks:** Top 3 Overall Champions plus 10 specialty categories (Beginner, Design, Originality, Game, Web/App, Utility/Bot, Solo Hack, and more).
+
+---
+
+## ⚖️ Judging Panel
+
+* **Nazim Kalim Shaikh** — 13-year-old Software Dev • Organizer & Host (Logo by @Draiveri)
+* **Animesh Alang** — Researcher at UC Santa Cruz (AI in Education) • Builder of dino.study
+* **Anshul Sharma** — Senior Manager, Knowledge Systems at Bristol Myers Squibb
+* **Zubair Zafar** — CEO of Robo OI • Founding Engineer at Andever AI
+* **Dipika Bogati** — M.S. in Computer Science, BGSU
+
+---
+Organized by Nazim Kalim Shaikh • 13 year old Software Dev © 2026 Nazim Kalim Shaikh. All rights reserved.
